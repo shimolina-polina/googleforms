@@ -1,0 +1,73 @@
+:root {
+  --background-color: hsl(0, 0%, 100%);
+  --accent-color: #ffced9;
+  --font-color: hsl(0, 0%, 0%);
+  --font-color-disabled: rgba(0, 0, 0, 0.247);
+  --link-color: #d598a3;
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: black;
+  background: white;
+  font-synthesis: none;
+  box-sizing: border-box;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  ::placeholder {
+    color: var(--font-color);
+    opacity: 0.9;
+  }
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+* {
+  box-sizing: border-box
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/fonts/Roboto-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-color: hsl(0, 1%, 26%);
+    --font-color: hsl(0, 0%, 100%);
+    --font-color-disabled: hsl(0, 0%, 73%);
+    --accent-color: #e3a5b0;
+    --link-color: #ffe9f4;
+  }
+}
+
+#root {
+  /*width: 1126px;*/
+  max-width: 100%;
+  margin: 0;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-weight: 500;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
